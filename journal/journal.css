@@ -54,3 +54,9 @@ article li { margin-bottom: 6px; }
 .list p { color: var(--mute); font-size: 15px; margin: 0; }
 footer { border-top: 1px solid var(--line); padding-block: 48px; color: var(--mute); font-size: 14px; text-align: center; }
 footer p { margin: 4px 0; }
+header nav a { white-space: nowrap; }
+@media (max-width: 520px) {
+  header nav { gap: 14px; }
+  header nav a[href="/"] { display: none; }
+  .brand small { display: none; }
+}
