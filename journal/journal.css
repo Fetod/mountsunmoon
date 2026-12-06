@@ -1,0 +1,56 @@
+/* 日月山 咖啡日誌：沿用官網的炭黑底、金色細線與字體 */
+:root {
+  --ink: #141413;
+  --ink-2: #1c1b19;
+  --line: #34312c;
+  --paper: #ece6da;
+  --mute: #a39b8c;
+  --gold: #c9a45c;
+  --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  --sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --latin: "Cormorant Garamond", "Times New Roman", serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: var(--paper); font-family: var(--sans); font-weight: 300; font-size: 17px; line-height: 2; letter-spacing: 0.02em; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--ink) 92%, transparent); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+header .wrap { max-width: 1040px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 12px; }
+.brand { text-decoration: none; display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+.brand img { height: 36px; width: auto; display: block; }
+.brand b { display: block; font-family: var(--serif); font-weight: 400; letter-spacing: 0.3em; font-size: 16px; line-height: 1.25; }
+.brand small { display: block; font-family: var(--latin); letter-spacing: 0.12em; font-size: 13px; line-height: 1.2; color: var(--mute); }
+header nav { display: flex; gap: 20px; font-size: 13px; }
+header nav a { text-decoration: none; color: var(--mute); }
+header nav a:hover, header nav a[aria-current] { color: var(--paper); }
+.eyebrow { font-family: var(--latin); font-size: 15px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.5; text-wrap: balance; }
+article { padding-block: clamp(48px, 9vw, 96px); }
+article h1 { font-size: clamp(26px, 5vw, 40px); margin: 16px 0 12px; }
+.meta { color: var(--mute); font-size: 14px; margin: 0 0 32px; }
+.cover { margin: 0 0 40px; }
+.cover img { width: 100%; height: auto; display: block; }
+.cover figcaption { color: var(--mute); font-size: 13px; margin-top: 8px; }
+article h2 { font-size: clamp(21px, 3.4vw, 26px); margin: 56px 0 16px; padding-top: 20px; border-top: 1px solid var(--gold); }
+article p { margin: 0 0 20px; }
+.solo { font-family: var(--serif); font-size: clamp(24px, 4vw, 30px); color: var(--gold); margin: 32px 0; }
+.verse { font-family: var(--serif); font-size: 19px; line-height: 2.1; margin: 28px 0; }
+article ol, article ul { margin: 0 0 20px; padding-left: 1.4em; }
+article li { margin-bottom: 6px; }
+.end { font-family: var(--serif); font-size: 20px; margin-top: 40px; color: var(--paper); }
+.links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px; }
+.btn { display: inline-block; padding: 11px 24px; border: 1px solid var(--gold); color: var(--paper); text-decoration: none; font-size: 14px; letter-spacing: 0.16em; }
+.btn:hover, .btn:focus-visible { background: var(--gold); color: var(--ink); }
+.btn.quiet { border-color: var(--line); color: var(--mute); }
+.faq h3 { font-size: 18px; margin: 28px 0 8px; }
+.faq p { color: var(--mute); }
+.list { list-style: none; padding: 0; margin: 32px 0 0; }
+.list li { border-top: 1px solid var(--line); padding: 24px 0; }
+.list li:last-child { border-bottom: 1px solid var(--line); }
+.list a { text-decoration: none; }
+.list h2 { font-size: 22px; margin: 6px 0; border: 0; padding: 0; }
+.list p { color: var(--mute); font-size: 15px; margin: 0; }
+footer { border-top: 1px solid var(--line); padding-block: 48px; color: var(--mute); font-size: 14px; text-align: center; }
+footer p { margin: 4px 0; }
