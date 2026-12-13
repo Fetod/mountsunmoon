@@ -350,7 +350,18 @@
       <p class="pull">一杯のよいコーヒーが暮らしに光をもたらし、子どもたちの芸術と音楽の夢も照らします。</p>
       <p class="lead">日月山クリスマス初回予約の 1 セットごとに、税込価格の 5%（送料を除く）を、LIA 五明国際学苑（Lumière International Academy）の実験教育における芸術・音楽の探究授業の支援に充てます。焙煎士が情熱をもって豆それぞれの魂を引き出すように、子どもたちもまた、絵筆や音符、美しいものとの出会いの中で、やさしく導かれるべき存在です。</p>
       <p class="lead">この冬、あなたの手の中のコーヒーは、風味をめぐる旅であり、子どもたちへの芸術の贈り物でもあります。</p>
-      <p class="fine">今回の発送完了後、支援金額と授業の記録をこのサイトで公開します。</p>
+      <div class="fund" data-fund data-lang="ja">
+        <p class="fund-label">灯り基金の累計</p>
+        <p class="fund-total">NT$<span data-f="total">555</span></p>
+        <div class="fund-bar" role="progressbar" aria-valuemin="0" aria-valuemax="1450" aria-valuenow="200"><span data-f="bar" style="width:13.8%"></span></div>
+        <p class="fund-meta">販売 <span data-f="packs">200</span>／1,450 包・<span data-f="updated">2026/12/14</span> 時点</p>
+        <p class="fund-note">お支払い済みのご注文のみを集計しています。入金のたびに基金へ記録し、初回 1,450 包が完売した時点でプロジェクトは完了です。</p>
+      </div>
+      <div class="notices">
+        <h3>基金のお知らせ</h3>
+        <ol data-f="notices"><li><time datetime="2026-11-20">2026/11/20</time><span>クリスマス初回予約を開始し、灯りプロジェクトがスタート。初回 1,450 包のドリップバッグ、1 セットごとに税込価格の 5% を寄付します。</span></li></ol>
+        <p class="fine">12/25 に総括を公開します。LIA 五明国際学苑へお渡しした後、日付・金額・授業の記録をここでお知らせします。</p>
+      </div>
     </div>
   </section>
 
@@ -429,3 +440,14 @@
     <p><a href="https://fetod.github.io/everlume/" target="_blank" rel="noopener">あわせて読む：日月山を支える恆曜グローバルと創設者の物語 →</a></p>
   </div>
 </footer>
+<script>
+(function(){var el=document.querySelector('[data-fund]');if(!el)return;var L=el.getAttribute('data-lang');
+var nf=new Intl.NumberFormat('en-US');
+function d(s){var p=s.split('-');if(L==='en'){return new Date(s+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'});}return p[0]+'/'+p[1]+'/'+p[2];}
+fetch('/giving.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(g){
+var q=function(k){return el.querySelector('[data-f="'+k+'"]');};
+q('total').textContent=nf.format(g.total);q('packs').textContent=nf.format(g.packs);q('updated').textContent=d(g.updated);
+var pc=Math.min(100,g.packs/g.goal*100);q('bar').style.width=pc.toFixed(1)+'%';el.querySelector('.fund-bar').setAttribute('aria-valuenow',g.packs);
+var ol=document.querySelector('[data-f="notices"]');if(ol&&g.notices&&g.notices.length){ol.innerHTML='';g.notices.slice().sort(function(a,b){return a.date<b.date?1:-1;}).forEach(function(n){var li=document.createElement('li');var t=document.createElement('time');t.setAttribute('datetime',n.date);t.textContent=d(n.date);var s=document.createElement('span');s.textContent=n[L]||n['zh-Hant'];li.appendChild(t);li.appendChild(s);ol.appendChild(li);});}
+}).catch(function(){});})();
+</script>
