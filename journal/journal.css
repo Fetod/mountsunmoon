@@ -60,3 +60,11 @@ header nav a { white-space: nowrap; }
   header nav a[href="/"] { display: none; }
   .brand small { display: none; }
 }
+
+/* share */
+.share { margin: 48px 0; padding: 28px 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; }
+.share-lead { font-family: var(--serif, 'Noto Serif TC', serif); font-size: 20px; color: var(--paper); margin: 0 0 6px; }
+.share-sub { color: var(--mute); font-size: 15px; margin: 0 0 20px; }
+.share-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.share-btns .btn { font: inherit; font-size: 14px; letter-spacing: 0.12em; background: transparent; cursor: pointer; }
+.share--end { border: 1px solid var(--gold); }
