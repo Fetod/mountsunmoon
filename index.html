@@ -248,6 +248,8 @@ footer { border-top: 1px solid var(--line); padding-block: 48px 64px; text-align
 footer .wrap > * + * { margin-top: 10px; }
 footer .mark { font-family: var(--serif); color: var(--paper); letter-spacing: 0.4em; font-size: 16px; }
 footer a { color: var(--mute); }
+footer .co { font-size: 12px; opacity: 0.7; }
+footer .co span { white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
 
@@ -743,20 +745,6 @@ header nav { margin-left: auto; }
     </div>
   </section>
 
-  <section id="company" class="company">
-    <div class="wrap">
-      <p class="eyebrow">Company</p>
-      <h2>公司簡介</h2>
-      <p class="lead">日月山 Mount Sun Moon 是費陀有限公司（Fetod Ltd.）的精品咖啡品牌，商業所得支持 LIA 五明國際學苑的教育計畫。</p>
-      <dl class="rows">
-        <dt>公司名稱</dt><dd>費陀有限公司 Fetod Ltd.</dd>
-        <dt>統一編號</dt><dd>00160662</dd>
-        <dt>公司地址</dt><dd>台北市文山區萬和街 6 號 3 樓</dd>
-        <dt>電話</dt><dd><a href="tel:+886986303810">0986-303-810</a></dd>
-        <dt>Email</dt><dd><a href="mailto:phoebe@lia.tw">phoebe@lia.tw</a></dd>
-      </dl>
-    </div>
-  </section>
 </main>
 
 <footer>
@@ -765,6 +753,7 @@ header nav { margin-left: auto; }
     <p>出品 費陀有限公司 Fetod Ltd. · mountsunmoon.com</p>
     <p>商業所得支持 <a href="https://www.lia.tw" target="_blank" rel="noopener">LIA 五明國際學苑</a> 的教育計畫</p>
     <p><a href="https://fetod.github.io/everlume/" target="_blank" rel="noopener">延伸閱讀：認識日月山背後的恆曜全球與創辦人故事 →</a></p>
+    <p class="co" id="company"><span>費陀有限公司</span> · <span>統一編號 00160662</span> · <span>台北市文山區萬和街 6 號 3 樓</span> · <span>0986-303-810</span> · <span>phoebe@lia.tw</span></p>
   </div>
 </footer>
 <script>
