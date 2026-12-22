@@ -62,9 +62,9 @@ header nav a { white-space: nowrap; }
 }
 
 /* share */
-.share { margin: 48px 0; padding: 28px 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; }
-.share-lead { font-family: var(--serif, 'Noto Serif TC', serif); font-size: 20px; color: var(--paper); margin: 0 0 6px; }
-.share-sub { color: var(--mute); font-size: 15px; margin: 0 0 20px; }
-.share-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-.share-btns .btn { font: inherit; font-size: 14px; letter-spacing: 0.12em; background: transparent; cursor: pointer; }
-.share--end { border: 1px solid var(--gold); }
+.share { margin: 32px 0; padding: 12px 0 0; border-top: 1px solid var(--line); text-align: left; }
+.share-lead { font-size: 14px; color: var(--mute); margin: 0 0 2px; }
+.share-sub { color: var(--mute); font-size: 13px; margin: 0 0 10px; opacity: .85; }
+.share-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.share-btns .btn { font: inherit; font-size: 12px; letter-spacing: 0.08em; padding: 5px 12px; background: transparent; cursor: pointer; }
+.share--end { margin-top: 40px; }
