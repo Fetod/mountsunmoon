@@ -1,9 +1,16 @@
 {
-  "total": 2928,
-  "packs": 1028,
+  "total": 4200,
+  "packs": 1450,
   "goal": 1450,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "notices": [
+    {
+      "date": "2026-12-26",
+      "zh-Hant": "耶誕微光計畫圓滿：首發 1,450 包全數完成。尋味人與企業一起訂購 1,258 包，愛心基金 NT$3,709；剩下的 192 包由費陀創辦人補足，愛心基金合計 NT$4,200，將支持 LIA 五明國際學苑孩子的藝術與音樂課。",
+      "zh-Hans": "圣诞微光计划圆满：首发 1,450 包全数完成。寻味人与企业一起订购 1,258 包，爱心基金 NT$3,709；剩下的 192 包由费陀创办人补足，爱心基金合计 NT$4,200，将支持 LIA 五明国际学苑孩子的艺术与音乐课。",
+      "en": "The Christmas Glimmer Project is complete: all 1,450 drip bags. Together you bought 1,258 bags (NT$3,709); Fetod's founder covered the remaining 192. The fund totals NT$4,200 for children's art and music classes at LIA.",
+      "ja": "クリスマス灯りプロジェクトが満了しました。初回 1,450 包を達成。皆さまのご注文 1,258 包で基金 NT$3,709、残り 192 包は費陀の創業者が補い、基金は合計 NT$4,200。LIA 五明国際学苑の子どもたちの美術・音楽の授業を支援します。"
+    },
     {
       "date": "2026-12-10",
       "zh-Hant": "第四款禮包「事事如意」（日月山 × MOGO）加入微光計畫：四包咖啡計入 1,450 包，茶包不佔名額，整份售價的 5% 都計入愛心基金。",
