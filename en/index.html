@@ -202,7 +202,8 @@ section > .wrap > .sub-en + .lead { margin-top: 6px; }
 .giftfig { margin: 0 0 28px; }
 .giftfig img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 .giftfig figcaption { font-size: 13px; color: var(--mute); margin-top: 8px; }
-.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border: 1px solid var(--line); }
+.plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--line); }
+@media (max-width: 1180px) and (min-width: 861px) { .plans { grid-template-columns: repeat(2, 1fr); } .plan:nth-child(odd) { border-left: 0; } .plan:nth-child(n+3) { border-top: 1px solid var(--line); } }
 .plan { padding: 32px 26px 30px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .plan + .plan { border-left: 1px solid var(--line); }
 .planimg { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line); }
@@ -248,6 +249,8 @@ footer { border-top: 1px solid var(--line); padding-block: 48px 64px; text-align
 footer .wrap > * + * { margin-top: 10px; }
 footer .mark { font-family: var(--serif); color: var(--paper); letter-spacing: 0.4em; font-size: 16px; }
 footer a { color: var(--mute); }
+footer .co { font-size: 12px; opacity: 0.7; }
+footer .co span { white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
 
@@ -347,7 +350,7 @@ summary { font-size: 19px; }
       <a href="#spirit">Spirit</a>
       <a href="#artisans">Artisans</a>
       <a href="#origins">Origins</a>
-      <a href="#plans">Pre-order</a>
+      <a href="#plans">Shop</a>
       <a href="#giving">Giving</a>
       <a href="#order">Ordering</a>
     </nav>
@@ -366,10 +369,10 @@ summary { font-size: 19px; }
       <h1>Still as the mountain,<br>lit by sun and moon.</h1>
       <p class="sub"><span>Five roasters. One box.</span><span>A good cup brings light to your day.</span></p>
       <div class="cta">
-        <a class="btn" href="#plans">Explore the pre-order sets</a>
+        <a class="btn" href="#plans">Explore the sets</a>
         <a class="btn quiet" href="#artisans">Meet the five artisans</a>
       </div>
-      <p class="eyebrow" style="margin-top:56px">Mount Sun Moon · Christmas 2026 Pre-order</p>
+      <p class="eyebrow" style="margin-top:56px">Mount Sun Moon · Collection</p>
     </div>
   </section>
 
@@ -625,17 +628,15 @@ summary { font-size: 19px; }
 
   <section id="plans">
     <div class="wrap">
-      <p class="eyebrow">Pre-order Collection</p>
-      <h2>2026 Year-end Debut · Christmas Pre-order</h2>
-      <p class="lead">Christmas 2026 first batch: 100 five-bag sets, 70 ten-bag sets and 25 Signature Gift Boxes. The five- and ten-bag sets stay in our regular range after Christmas. Every set in this batch gives 5% to children's arts and music classes.</p>
-      <figure class="giftfig"><img src="../assets/gift.jpg" alt="Mount Sun Moon Christmas gift box: gifts under a Christmas tree, drip-bag coffee and Mount Sun Moon senbei" loading="lazy" width="1200" height="800"><figcaption>Christmas limited gift box for pre-order. Final packaging may differ.</figcaption></figure>
+      <p class="eyebrow">Collection</p>
+      <h2>Mount Sun Moon Gift Sets · Lunar New Year</h2>
+      <p class="lead">Five artisans, five flavors, one box. The five-bag set, ten-bag set, Lunar New Year Signature Gift Box and the Shi Shi Ru Yi gift bag (Mount Sun Moon × MOGO) are all part of our regular range — for yourself or as a gift. The 2026 Christmas Glimmer Project was completed on December 25. Thank you to everyone who took part.</p>
       <div class="plans">
         <div class="plan">
           <span class="tag">Plan 1</span>
           <h3>5-Bag Discovery Set</h3>
           <p class="price"><small>US$</small>12</p>
-          <p class="limit">Limited to 100 boxes</p>
-          <ul>
+                    <ul>
             <li>1 bag from each of the five roasters, 5 bags in all</li>
             <li>Paper box with carry cord, no plastic bag</li>
           </ul>
@@ -646,25 +647,33 @@ summary { font-size: 19px; }
           <span class="tag">Plan 2</span>
           <h3>10-Bag Gift Set</h3>
           <p class="price"><small>US$</small>24</p>
-          <p class="limit">Limited to 70 boxes</p>
-          <ul>
+                    <ul>
             <li>2 bags from each of the five roasters, 10 bags in all</li>
             <li>Comes in a black cotton drawstring pouch with the gold Mount Sun Moon mark</li>
           </ul>
           <p class="for">For gifting or for yourself; for collectors who value everyday beauty.</p>
         </div>
         <div class="plan">
-          <span class="tag">Plan 3 · Christmas Limited</span>
-          <h3>Christmas Signature Gift Box</h3>
+          <span class="tag">Plan 3 · Lunar New Year</span>
+          <h3>Lunar New Year Signature Gift Box</h3>
           <p class="price"><small>US$</small>60</p>
-          <p class="limit">Limited to 25 boxes</p>
-          <ul>
+                    <ul>
             <li>2 bags from each of the five roasters, 10 bags in all</li>
             <li>Limited-edition Kobayashi Senbei set</li>
             <li>Mount Sun Moon portable gooseneck pour-over kettle</li>
-            <li>Gift-box packaging with a Mount Sun Moon Christmas card</li>
+            <li>Gift-box packaging with a Mount Sun Moon greeting card</li>
           </ul>
-          <p class="for">For gift exchanges, year-end corporate thank-yous and dedicated specialty-coffee lovers.</p>
+          <p class="for">For Lunar New Year visits, corporate year-end and spring banquet gifts, and dedicated specialty-coffee lovers.</p>
+        </div>
+        <div class="plan">
+          <span class="tag">Plan 4 · Mount Sun Moon × MOGO</span>
+          <h3>Shi Shi Ru Yi Gift Bag</h3>
+          <p class="price"><small>NT$</small>486</p>
+          <ul>
+            <li>4 drip bags + 4 MOGO Tea House specialty tea bags</li>
+            <li>Red or gold ribbon drawstring pouch with a hang tag</li>
+          </ul>
+          <p class="for">A co-branded gift for Lunar New Year visits (currently sold in Taiwan only).</p>
         </div>
       </div>
       <p class="fine">Prices in US dollars apply to orders shipped to the United States and Canada. Shipping is charged separately.</p>
@@ -678,7 +687,7 @@ summary { font-size: 19px; }
       <h2>Christmas Glimmer Project</h2>
       <p class="big">5%<small>of every first-batch box</small></p>
       <p class="pull">A good cup of coffee brings light to life, and lights up children's dreams of art and music.</p>
-      <p class="lead">For every set in our first Christmas batch, we give 5% of the tax-inclusive price to arts and music classes at Lumière International Academy (LIA), an experimental school in Taiwan.</p>
+      <p class="lead">For every set in our first Christmas batch, we gave 5% of the tax-inclusive price to arts and music classes at Lumière International Academy (LIA), an experimental school in Taiwan.</p>
       <p class="lead">This winter, your coffee is a flavour journey — and an art gift for children.</p>
       <div class="fund" data-fund data-lang="en">
         <p class="fund-label">Glimmer Fund so far</p>
@@ -691,7 +700,7 @@ summary { font-size: 19px; }
       <div class="notices">
         <h3>Fund notices</h3>
         <ol data-f="notices"><li><time datetime="2026-11-20">2026/11/20</time><span>Christmas pre-orders open and the Glimmer Project begins: 1,450 drip bags in the first batch, 5% of the tax-inclusive price of every set given.</span></li></ol>
-        <p class="fine">A final summary will be posted on December 25. Once the fund is transferred to LIA, the date, amount and class records will be posted here.</p>
+        <p class="fine">The project was completed on December 25. Once the fund is transferred to LIA, the date, amount and class records will be posted here.</p>
       </div>
     </div>
   </section>
@@ -702,7 +711,7 @@ summary { font-size: 19px; }
       <h2>Ordering information</h2>
       <div class="steps" style="grid-template-columns:repeat(2,1fr)">
         <div><b>Open now</b><span>First release: 1,450 drip bags in total; five- and ten-bag sets can still be ordered afterwards.</span></div>
-        <div><b>From 12/01</b><span>Orders begin shipping; we keep taking orders while stock lasts.</span></div>
+        <div><b>Shipping</b><span>Orders ship in sequence once payment is confirmed.</span></div>
       </div>
       <div class="ordering">
         <b>How to order</b>
@@ -715,15 +724,15 @@ summary { font-size: 19px; }
       <div>
         <details>
           <summary>How do shipping and delivery work?</summary>
-          <p>Taiwan: free shipping from NT$1,000, otherwise NT$85. International shipping is quoted separately. Shipping starts 1 December.</p>
+          <p>Taiwan: free shipping from NT$1,000, otherwise NT$85. International shipping is quoted separately. Orders ship in sequence once payment is confirmed.</p>
         </details>
         <details>
           <summary>Can companies order in bulk?</summary>
           <p>Yes. Special pricing from 100 sets, and we welcome custom co-branded gift boxes with your company logo. Please email <a href="mailto:hello@mountsunmoon.com">hello@mountsunmoon.com</a>.</p>
         </details>
         <details>
-          <summary>Can I still order after Christmas?</summary>
-          <p>Yes. The five- and ten-bag sets are regular products. The Signature Gift Box is a Christmas limited edition, while stocks last. The Christmas Glimmer Project covers the first 1,450 drip bags of the Christmas release, across all three sets, and is complete once they sell. Orders after that are not part of this donation; our next giving project will be announced separately.</p>
+          <summary>Can I still order now that the Glimmer Project has ended?</summary>
+          <p>Yes. The five-bag set, ten-bag set and Lunar New Year Signature Gift Box are regular products. The Christmas Glimmer Project covered the first 1,450 drip bags and was completed on December 25, with NT$4,200 raised. Later orders are not part of this donation; our next giving project will be announced separately.</p>
         </details>
         <details>
           <summary>How long does the coffee keep?</summary>
