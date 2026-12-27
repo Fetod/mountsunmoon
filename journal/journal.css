@@ -68,3 +68,10 @@ header nav a { white-space: nowrap; }
 .share-btns { display: flex; flex-wrap: wrap; gap: 6px; }
 .share-btns .btn { font: inherit; font-size: 12px; letter-spacing: 0.08em; padding: 5px 12px; background: transparent; cursor: pointer; }
 .share--end { margin-top: 40px; }
+
+.share-qr { display: none; }
+@media (min-width: 768px) {
+  .share-qr { display: flex; align-items: center; gap: 18px; margin: 14px 0 6px; }
+  .share-qr img { width: 120px; height: 120px; border-radius: 8px; background: #fff; padding: 6px; }
+  .share-qr p { margin: 0; font-size: 14px; line-height: 1.7; opacity: .8; }
+}
